@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Aether Labs</title>
+  <meta name="description" content="Explore our high-fidelity creations across web platforms, design systems, and machine learning modules.">
+  <link rel="stylesheet" href="style.css">
+  <script src="navbar.js" defer></script>
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow-container">
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+  </div>
+
+  <!-- Portfolio Header -->
+  <section style="padding-top: 140px; padding-bottom: 40px;">
+    <div class="container" style="text-align: center;">
+      <span class="section-tag">OUR PROJECTS</span>
+      <h1 class="hero-title" style="font-size: 3.5rem; margin-bottom: 1rem;">Selected Works</h1>
+      <p class="hero-description" style="margin: 0 auto; max-width: 600px;">
+        A showcase of high-end software solutions, visual systems, and bespoke digital platforms.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery & Filters -->
+  <section style="padding-top: 0; padding-bottom: 100px;">
+    <div class="container">
+      
+      <!-- Interactive Filter Menu -->
+      <div class="filter-menu">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid">
+        
+        <!-- Project 1 -->
+        <div class="portfolio-item" data-category="web" data-title="Aether Platform" data-desc="A fully interactive high-performance WebGL dashboard featuring microsecond data refreshing, floating glass widgets, and custom state managers." data-img="aether.png">
+          <img src="aether.png" alt="Aether Platform" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Web Development</span>
+            <h3 class="portfolio-title">Aether Platform</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-item" data-category="design" data-title="Nova Design Language" data-desc="A premium multi-platform branding design guidelines kit, including customized Outfit typography tokens, fluid border scales, and interactive design nodes." data-img="nova.png">
+          <img src="nova.png" alt="Nova Design Language" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">UI/UX Design</span>
+            <h3 class="portfolio-title">Nova Design Language</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-item" data-category="ai" data-title="Sentient Analytics" data-desc="Bespoke deep learning dashboard featuring network model visualization node trees, streaming classification arrays, and predictive user behavior logs." data-img="sentient.png">
+          <img src="sentient.png" alt="Sentient Analytics" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Artificial Intelligence</span>
+            <h3 class="portfolio-title">Sentient Analytics</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio-item" data-category="web" data-title="Vertex Cloud" data-desc="Virtualization dashboard featuring interactive 3D spatial node management, automated CDN replication models, and premium glassmorphic graphs." data-img="vertex.png">
+          <img src="vertex.png" alt="Vertex Cloud" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Web Development</span>
+            <h3 class="portfolio-title">Vertex Cloud</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio-item" data-category="design" data-title="Iris System" data-desc="Bespoke visuals design system asset library providing brand style guidelines, dynamic logo variations, and custom SVG animation components." data-img="nova.png">
+          <img src="nova.png" alt="Iris System" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">UI/UX Design</span>
+            <h3 class="portfolio-title">Iris System</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="portfolio-item" data-category="ai" data-title="Chronos Engine" data-desc="Time-series prediction neural networks, mapping dynamic traffic fluctuations and server loads with up to 99.8% precision." data-img="sentient.png">
+          <img src="sentient.png" alt="Chronos Engine" class="portfolio-img">
+          <div class="portfolio-overlay">
+            <span class="portfolio-cat">Artificial Intelligence</span>
+            <h3 class="portfolio-title">Chronos Engine</h3>
+            <span class="portfolio-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="portfolio-lightbox">
+    <div class="lightbox-close">&times;</div>
+    <div class="lightbox-content">
+      <div class="lightbox-body">
+        <div class="lightbox-img-wrapper">
+          <img src="" alt="" class="lightbox-img" id="lightbox-image">
+        </div>
+        <div class="lightbox-info">
+          <span class="lightbox-cat" id="lightbox-category">Category</span>
+          <h2 class="lightbox-title" id="lightbox-title">Project Title</h2>
+          <p class="lightbox-desc" id="lightbox-description">Project description goes here.</p>
+          <a href="contact.html" class="btn btn-primary" style="align-self: flex-start;">Inquire About Project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">A</div>
+            AETHER<span class="text-gradient">LABS</span>
+          </a>
+          <p class="footer-desc">
+            Empowering modern businesses with beautiful digital interfaces and cognitive software platforms.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.49-11.05 1-11.6 8.56"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-nav-title">Studio</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-nav-title">Innovations</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">Cognitive UI</a></li>
+            <li><a href="#" class="footer-link">Quantum Grid</a></li>
+            <li><a href="#" class="footer-link">Aether Engines</a></li>
+            <li><a href="#" class="footer-link">Hyper-Scale App</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aether Labs. All rights reserved.</p>
+        <p>Built with absolute care and premium aesthetics.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Portfolio Logic Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Filtering Logic
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const filterValue = button.getAttribute('data-filter');
+
+          // Update active class on buttons
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+
+          // Filter items in grid
+          portfolioItems.forEach(item => {
+            const category = item.getAttribute('data-category');
+            if (filterValue === 'all' || category === filterValue) {
+              item.style.display = 'block';
+              item.style.animation = 'fadeIn 0.5s ease forwards';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 2. Lightbox Modal Logic
+      const lightbox = document.getElementById('portfolio-lightbox');
+      const lightboxClose = document.querySelector('.lightbox-close');
+      const lightboxImg = document.getElementById('lightbox-image');
+      const lightboxCategory = document.getElementById('lightbox-category');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxDesc = document.getElementById('lightbox-description');
+
+      portfolioItems.forEach(item => {
+        item.addEventListener('click', () => {
+          const title = item.getAttribute('data-title');
+          const categoryName = item.querySelector('.portfolio-cat').textContent;
+          const desc = item.getAttribute('data-desc');
+          const img = item.getAttribute('data-img');
+
+          lightboxImg.src = img;
+          lightboxCategory.textContent = categoryName;
+          lightboxTitle.textContent = title;
+          lightboxDesc.textContent = desc;
+
+          lightbox.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      // Close modal events
+      lightboxClose.addEventListener('click', closeModal);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeModal();
+      });
+
+      function closeModal() {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
+</body>
+</html>
